@@ -7,7 +7,7 @@ Joomla :
 `$log_path = '/home/cpcoursegude/public_html/joomla123/logs';`   
 `$tmp_path = '/home/cpcoursegude/public_html/joomla123/tmp';`   
 
-or the corresponding tml/log files in C:\xampp\htdocs  
+or with the corresponding tml/log files in C:\xampp\htdocs  
 
 DB :  
 1. Export the DB from the hosting (use phpMyAdmin -> Export) or the exported script in courseguide/scripts repo (might not be up to date)  
