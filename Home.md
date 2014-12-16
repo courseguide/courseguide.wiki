@@ -1,1 +1,1 @@
-Welcome to the courseguide wiki!
+[deploy locally](https://github.com/courseguide/courseguide/wiki/Deploy-locally)
