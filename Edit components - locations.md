@@ -1,3 +1,4 @@
+* Edit search result view :  
 /home/cpcoursegude/public_html/joomla123/components/com_rssearch/views/results/tmpl/default.php :  
 ```
 <?php if ($this->type && isset($result->type)) { ?>
@@ -6,4 +7,8 @@
 			</div>
 			<?php } ?>
 ```
+
+* Edit contact form :  
+home/cpcoursegude/public_html/joomla123/templates/baseline/html/com_contact/contact
+
 
