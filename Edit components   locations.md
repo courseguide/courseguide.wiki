@@ -9,6 +9,10 @@
 ```
 
 * Edit contact form :  
-home/cpcoursegude/public_html/joomla123/templates/baseline/html/com_contact/contact
+/home/cpcoursegude/public_html/joomla123/templates/baseline/html/com_contact/contact  
+
+* Graph components / modules :  
+/home/cpcoursegude/public_html/joomla123/components/com_freevotes/  
+/home/cpcoursegude/public_html/joomla123/moduless/mod_freevotes/  
 
 
