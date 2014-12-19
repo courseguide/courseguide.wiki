@@ -15,7 +15,7 @@
 /home/cpcoursegude/public_html/joomla123/components/com_freevotes/  
 /home/cpcoursegude/public_html/joomla123/moduless/mod_freevotes/  
 
-* edit search bar : 
+* edit search bar :   
 /var/www/html/joomla123/modules/mod_rssearch/tmpl/default.php
 
 
