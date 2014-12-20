@@ -23,6 +23,8 @@ and also edit the content of "all results" list :
 /home/cpcoursegude/public_html/joomla123/moduless/mod_freevotes/  
 
 * edit search bar :   
-/var/www/html/joomla123/modules/mod_rssearch/tmpl/default.php
+/var/www/html/joomla123/modules/mod_rssearch/tmpl/default.php  
 
+* remove the images from the menu buttons :  
+/var/www/html/joomla123/templates/baseline/html/mod_menu/yjsgmega 
 
