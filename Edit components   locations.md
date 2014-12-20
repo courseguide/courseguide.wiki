@@ -1,12 +1,19 @@
 * Edit search result view :  
 /home/cpcoursegude/public_html/joomla123/components/com_rssearch/views/results/tmpl/default.php :  
+
 ```
 <?php if ($this->type && isset($result->type)) { ?>
 			<div class="rssearch_type">
 				<!--(<?php echo $result->type; ?>)--> COMMENT THIS OUT TO REMOVE "Joomla article" tag
 			</div>
 			<?php } ?>
+```  
+and also edit the content of "all results" list : 
 ```
+<div class="rssearch_content">
+				<?php echo substr_replace(substr_replace($this->HighlightSearch($this->search, $this->cutText($result->text, $this->nr_words)), "", 0, 27), "", -15, 15); ?> </div>
+```
+
 
 * Edit contact form :  
 /home/cpcoursegude/public_html/joomla123/templates/baseline/html/com_contact/contact  
