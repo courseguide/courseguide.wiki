@@ -26,5 +26,5 @@ and also edit the content of "all results" list :
 /var/www/html/joomla123/modules/mod_rssearch/tmpl/default.php  
 
 * remove the images from the menu buttons :  
-/var/www/html/joomla123/templates/baseline/html/mod_menu/yjsgmega 
+/var/www/html/joomla123/templates/baseline/html/mod_menu/yjsgmega/yjsg_modhelper.php
 
