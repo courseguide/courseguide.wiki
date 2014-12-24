@@ -3,5 +3,5 @@
 [insert bunch of new courses](https://github.com/courseguide/courseguide/wiki/Manage-to-import-the-courses-with-the-limited-possibilities-that-the-virtual-hosting-provide)  
 [update graph settings in module](https://github.com/courseguide/courseguide/wiki/Query-to-update-only-part-of-the-module-%28graph-settings%29)  
 [edit components, modules - file location](https://github.com/courseguide/courseguide/wiki/Edit-components---locations)  
-[invitation edit content](https://github.com/courseguide/courseguide/wiki/Edit-invitation-email-content)
+[invitation edit content](https://github.com/courseguide/courseguide/wiki/Edit-invitation-email-content)  
 [invitation to someone without university email](https://github.com/courseguide/courseguide/wiki/Send-invitation-to-someone-without-university-email)
